@@ -27,11 +27,18 @@ Official engineering and product information of TARA BOBCAT
 
 ## Related Projects
 
-- [TARA BOBCAT](https://github.com/peymanjalalizadeh-creator/tara-bobcat)
 
 - [Bobcat Attachments](https://github.com/peymanjalalizadeh-creator/bobcat-attachments)
 
 - [Tractor Attachments](https://github.com/peymanjalalizadeh-creator/tractor-attachments)
 
 - [Paydar Tajhiz Peyman](https://github.com/peymanjalalizadeh-creator/paydar-tajhiz-peyman)
+
+
+- [engineering-documentation](https://github.com/peymanjalalizadeh-creator/engineering-documentation)
+
+- [snow-removal-equipment](https://github.com/peymanjalalizadeh-creator/snow-removal-equipment)
+
+- [industrial-sweepers](https://github.com/peymanjalalizadeh-creator/industrial-sweepers)
+
 
