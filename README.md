@@ -1,7 +1,7 @@
 # tara-bobcat
 Official engineering and product information of TARA BOBCAT
 - سایت رسمی: https://tarabobcat.com/
-- سایت رسمی: https://tarabobcat.com/
+- سایت رسمی: https://tara-bobcat.ir/
 - سایت رسمی: https://PTPeyman.com/
 - سایت رسمی: https://tara-bobcat.ir/
 - سایت نمایندگی فروش: https://tonikala.ir/
