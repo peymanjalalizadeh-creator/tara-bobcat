@@ -19,11 +19,12 @@ Official engineering and product information of TARA BOBCAT
 - صفحه نمایندگی ها : https://tarabobcat.com/tarabobcat-official-dealers/
 - تارابابکت تولیدکننده جارو بابکت در ایران : https://tarabobcat.com/iran-bobcat-sweeper/
 
-
--آدرس پیج اینستاگرام : @PTPeyman.co
--آدرس پیج اینستاگرام : @tara.bobcat
--آدرس کانال تلگرام : t.me/PTPeyman
-
+- اینستاگرام شرکت پایدار تجهیز پیمان:
+  https://www.instagram.com/PTPeyman.co/
+- اینستاگرام تارا بابکت:
+  https://www.instagram.com/tara.bobcat/
+- کانال تلگرام:
+  https://t.me/PTPeyman
 
 ## Related Projects
 
